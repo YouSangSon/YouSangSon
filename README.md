@@ -1,114 +1,46 @@
-<div align="center">
+# YouSangSon
 
-# 👋 Hi, I'm YouSangSon
+**Backend / Platform Engineer**
 
-<a href="https://github.com/YouSangSon">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=4D9BE6&center=true&vCenter=true&width=620&lines=Backend+%2F+Platform+Engineer;Distributed+Systems+%C2%B7+Cloud+Native;Building+AI+Agent+tooling+%26+memory+infra;Go+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+Dart" alt="Typing SVG" />
-</a>
+Go·Kotlin으로 분산 서버와 데이터·메시징 파이프라인을 만듭니다.
+코딩 에이전트가 이전 작업을 기억하고 코드 변경의 영향을 살펴볼 수 있도록 돕는 도구에도 관심이 있습니다.
 
-**분산 시스템과 클라우드 네이티브 백엔드를 만들고, 요즘은 AI 에이전트를 위한 메모리·임팩트 인프라를 만듭니다.**
-_I build distributed, cloud-native backends — and lately, memory & impact infrastructure for AI coding agents._
+I build distributed backends and data pipelines, and tools for AI coding agents.
 
-<br/>
+[기술 블로그](https://yousangson.github.io/) · [공개 저장소](https://github.com/YouSangSon?tab=repositories)
 
-![Profile views](https://komarev.com/ghpvc/?username=YouSangSon&style=for-the-badge&color=4D9BE6&label=PROFILE+VIEWS)
-[![Blog](https://img.shields.io/badge/Blog-yousangson.github.io-1f6feb?style=for-the-badge&logo=jekyll&logoColor=white)](https://yousangson.github.io)
-[![GitHub](https://img.shields.io/badge/GitHub-@YouSangSon-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YouSangSon)
+## 하는 일과 관심사
 
-</div>
+- **백엔드·플랫폼** — Go·Kotlin 기반 서버, 메시징, 여러 데이터베이스를 연동하는 플랫폼을 설계하고 구현합니다.
+- **AI 에이전트 도구** — Claude Code·Codex를 위한 지속 메모리, 코드 변경 영향 분석, MCP(Model Context Protocol) 연동 도구를 만듭니다.
+- **데이터 제품** — 투자 데이터 파이프라인, 자동매매 봇, 투자 SNS에 관심이 있습니다.
 
----
+DDD, Clean Architecture, TDD와 이벤트 기반 설계를 활용합니다.
 
-## 🧭 About Me · 소개
+## 기술 글
 
-- 🛠️ **Backend / Platform Engineer** — Go·Kotlin 기반 분산 서버, 메시징, 멀티 DB 플랫폼을 설계·구현합니다.
-  <br/>I design and build distributed servers, messaging pipelines, and multi-database platforms in **Go** and **Kotlin**.
-- 🤖 **AI Agent Tooling** — Claude Code·Codex 같은 코딩 에이전트를 위한 **퍼시스턴트 메모리·임팩트 분석·MCP** 도구를 만듭니다.
-  <br/>I'm building **persistent memory, impact intelligence, and MCP** tooling for coding agents.
-- 📈 **Fintech & Data** — 투자 데이터 파이프라인, 자동매매 봇, 투자 SNS 같은 데이터 중심 프로덕트에 관심이 많습니다.
-  <br/>Investment data pipelines, auto-trading bots, and investing-focused social products.
-- 🧱 **Engineering principles** — DDD · Clean Architecture · TDD · 이벤트 기반 설계 (CDC, Pub/Sub).
+### [닫힌 Go 채널이 CPU를 계속 쓰게 만든 이유](https://yousangson.github.io/posts/cpu-100-percent-goroutine-leak-fix/)
 
----
+닫힌 채널의 수신이 즉시 완료되는 이유와 `select` 루프의 종료 조건을 예제로 살펴봅니다.
+CPU를 쓰는 반복과 대기 중인 고루틴을 구분해 진단합니다.
 
-## 🛠️ Tech Stack
+### [Kafka와 Redis로 실시간 답변의 유실을 어디까지 복구할까](https://yousangson.github.io/posts/kafka-vs-redis-realtime-messaging/)
 
-### Languages
-![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+브로커에 이벤트를 저장한 뒤에도 브라우저는 답변을 놓칠 수 있습니다.
+재접속 시 빠진 내용을 복구하려면 커서, 재생할 기록, 중복 처리에 어떤 역할을 맡겨야 하는지 설명합니다.
 
-### Frameworks & Runtimes
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Gin](https://img.shields.io/badge/Gin-%23008ECF.svg?style=for-the-badge&logo=gin&logoColor=white)
-![Fiber](https://img.shields.io/badge/Fiber-00ACD7?style=for-the-badge&logo=go&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Riverpod](https://img.shields.io/badge/Riverpod-0553B1?style=for-the-badge&logo=flutter&logoColor=white)
+### [AtomMem: 언제 기억하고 언제 고칠지 학습하기](https://yousangson.github.io/posts/atommem-learned-memory-operations/)
 
-### Cloud & Infra
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Cloud Run](https://img.shields.io/badge/Cloud%20Run-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+논문 리뷰에서는 기억을 저장·검색·수정·삭제하는 도구와 그 도구를 선택하는 정책을 구분합니다.
+작은 기억 상태 예시와 논문 실험을 따라가며 학습 효과와 비용, 적용 범위를 살펴봅니다.
 
-### Data & Messaging
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![gRPC](https://img.shields.io/badge/gRPC-%23244C5A.svg?style=for-the-badge&logo=grpc&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white)
+[전체 글 보기 →](https://yousangson.github.io/)
 
-### AI · Agents
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-1f6feb?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
-![ONNX](https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white)
+## 사용 기술
 
-### Tooling & Observability
-![k6](https://img.shields.io/badge/k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YouSangSon&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YouSangSon&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Top Languages" />
-
-<br/>
-
-<img height="165" src="https://streak-stats.demolab.com/?user=YouSangSon&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
-
-</div>
-
----
-
-## ✍️ Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
-</div>
-
----
-
-<div align="center">
-
-⭐️ _Thanks for stopping by — feel free to explore the repos above._ ⭐️
-
-</div>
+- **언어**: Go · Kotlin · Python · TypeScript · Dart · Java · Shell
+- **서버·앱**: Spring Boot · Gin · Fiber · Node.js · Flutter · Riverpod
+- **데이터·메시징**: PostgreSQL · MySQL · MongoDB · Redis · Kafka · RabbitMQ · Qdrant · gRPC
+- **클라우드·배포**: Google Cloud · Cloud Run · Kubernetes · Docker · GitHub Actions
+- **AI·에이전트**: Claude · Codex · MCP · ONNX
+- **개발·운영 도구**: k6 · Grafana · Apache Airflow · Postman · Notion · Slack
