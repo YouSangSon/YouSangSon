@@ -2,16 +2,17 @@
 
 **Backend / Platform Engineer**
 
-Go·Kotlin으로 분산 서버와 데이터·메시징 파이프라인을 만듭니다.
+분산 백엔드와 AI Agent·RAG 서비스를 개발합니다.
 코딩 에이전트가 이전 작업을 기억하고 코드 변경의 영향을 살펴볼 수 있도록 돕는 도구에도 관심이 있습니다.
 
-I build distributed backends and data pipelines, and tools for AI coding agents.
+I build distributed backends, AI agent and RAG services, and tools for coding agents.
 
 [기술 블로그](https://yousangson.github.io/) · [공개 저장소](https://github.com/YouSangSon?tab=repositories)
 
 ## 하는 일과 관심사
 
 - **백엔드·플랫폼** — Go·Kotlin 기반 서버, 메시징, 여러 데이터베이스를 연동하는 플랫폼을 설계하고 구현합니다.
+- **Agent·RAG 서비스** — 에이전트 실행·대화 관리 기능과 문서 처리·검색을 답변 생성에 연결하는 RAG(검색 증강 생성) 서비스 기능을 개발합니다.
 - **AI 에이전트 도구** — Claude Code·Codex를 위한 지속 메모리, 코드 변경 영향 분석, MCP(Model Context Protocol) 연동 도구를 만듭니다.
 - **데이터 제품** — 투자 데이터 파이프라인, 자동매매 봇, 투자 SNS에 관심이 있습니다.
 
