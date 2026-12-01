@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c51bf,100:0e7490&fontColor=ffffff&height=180&section=header&text=YouSangSon&fontSize=56&fontAlignY=36&desc=Backend%20%26amp%3B%20AI%20Agent%20Developer&descAlignY=56" alt="YouSangSon" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:4c51bf,100:0e7490&fontColor=ffffff&height=180&section=header&text=YouSangSon&fontSize=56&fontAlignY=40&desc=Backend%20%26amp%3B%20AI%20Agent%20Developer&descAlignY=62" alt="YouSangSon" width="100%">
 </p>
 
 <p align="center">
@@ -103,5 +103,5 @@
 </details>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c51bf,100:0e7490&height=100&section=footer" alt="" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:4c51bf,100:0e7490&height=100&section=footer" alt="" width="100%">
 </p>
